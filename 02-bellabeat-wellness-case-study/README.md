@@ -39,23 +39,3 @@ Bellabeat manufactures health-focused smart products designed for women—includ
 * [Executive Report](Bellabeat_Wellness_Case_Study_Report.docx)
 * [Presentation Deck](Bellabeat_Wellness_Presentation.pdf)
 ```[cite: 1, 10, 11, 12, 13, 14, 15, 16]
-
-4. Scroll down and click **Commit changes**.
-
----
-
-### Step 2: Upload Your Bellabeat Notebook, Report & Presentation
-1. Inside `02-bellabeat-wellness-case-study`, click **Add file → Upload files**.
-2. Upload your Bellabeat notebook (`BELLABEAT_HEALTH_TEMISOLA.ipynb`—or rename it to `bellabeat_wellness_analysis.ipynb` to match the link in `README.md`), `Bellabeat_Wellness_Case_Study_Report.docx`, and `Bellabeat_Wellness_Presentation.pptx` (or export it to `Bellabeat_Wellness_Presentation.pdf` first so GitHub previews it in the browser)[cite: 10, 15, 16].
-3. Click **Commit changes**.
-
----
-
-### Step 3: Create `images/` Inside `02-bellabeat-wellness-case-study` and Upload All 4 PNGs
-1. Inside `02-bellabeat-wellness-case-study`, click **Add file → Create new file**.
-2. In the filename box, type:
-   `images/bellabeat_chart_0.png`
-3. Type a word like `chart` in the editor below, scroll down, and click **Commit changes**.
-4. Open the new **`images`** folder inside `02-bellabeat-wellness-case-study`, click **Add file → Upload files**, drag in all four downloaded PNGs (`bellabeat_chart_0.png`, `bellabeat_chart_1.png`, `bellabeat_chart_2.png`, `bellabeat_chart_3.png`), and click **Commit changes**[cite: 11, 12, 13, 14].
-
-Once committed, open `02-bellabeat-wellness-case-study/README.md` to confirm all 4 charts render cleanly. Let me know when you're ready for folder `03` (`03-insurance-charges-risk-analysis`)!
